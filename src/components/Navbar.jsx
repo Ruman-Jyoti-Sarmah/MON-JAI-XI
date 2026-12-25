@@ -39,9 +39,12 @@ export default function Navbar() {
     };
   }, [open]);
 
+  const isHome = location.pathname === '/';
+  const overlay = isHome && !scrolled && !open;
+
   return (
     <>
-      <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
+      <header className={`navbar ${scrolled ? 'scrolled' : ''} ${overlay ? 'overlay' : ''}`}>
         <div className="container nav-inner">
           <Link to="/" className="nav-brand" aria-label="MON-JAI-XI Home">
             <img src={logo} alt="MON-JAI-XI Logo" />
