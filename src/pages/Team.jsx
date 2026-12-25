@@ -3,6 +3,7 @@ import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
+import teamHero from '../assets/photos/team-hero.jpg';
 import { MANAGEMENT, ADVISORS, SUPPORT_STAFF } from '../data/siteData';
 
 export default function Team() {
@@ -13,6 +14,8 @@ export default function Team() {
         title="The people behind"
         accent="MON-JAI-XI"
         subtitle="The core team, advisors and branch staff who run MON-JAI-XI."
+        image={teamHero}
+        imageAlt="Players walking onto the ground"
       />
 
       {/* Core management */}

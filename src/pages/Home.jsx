@@ -12,8 +12,8 @@ import {
   Trophy,
   Users,
 } from 'lucide-react';
-import logo from '../assets/MON-JAI-XI-Logo.jpeg';
 import heroBg from '../assets/hero-background.jpg';
+import homeAbout from '../assets/photos/home-about.jpg';
 import Reveal from '../components/Reveal';
 import Counter from '../components/Counter';
 import SectionHeading from '../components/SectionHeading';
@@ -167,7 +167,7 @@ export default function Home() {
             </Reveal>
 
             <Reveal className="split-media" delay={0.15}>
-              <img src={logo} alt="MON-JAI-XI emblem" />
+              <img src={homeAbout} alt="MON-JAI-XI batter raising his bat" />
             </Reveal>
           </div>
 

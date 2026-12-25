@@ -11,6 +11,7 @@ import {
   isValidPhone,
 } from '../components/FormKit';
 import useForm from '../hooks/useForm';
+import registerHero from '../assets/photos/register-hero.jpg';
 import { BRANCHES } from '../data/siteData';
 import { todayISO } from '../utils/format';
 
@@ -62,6 +63,8 @@ export default function Register() {
         title="Player"
         accent="registration"
         subtitle="Fill the form below to register for MON-JAI-XI trials. Our branch team will contact you."
+        image={registerHero}
+        imageAlt="Bat, ball and stumps on a cricket pitch"
       />
 
       <section className="section" style={{ paddingTop: 24 }}>

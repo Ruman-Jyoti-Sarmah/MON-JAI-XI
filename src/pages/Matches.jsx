@@ -3,6 +3,7 @@ import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
+import matchesHero from '../assets/photos/matches-hero.jpg';
 import { UPCOMING_MATCHES, RESULTS } from '../data/siteData';
 import { dateParts, getUpcomingMatches } from '../utils/format';
 
@@ -35,6 +36,8 @@ export default function Matches() {
         title="Fixtures &"
         accent="Results"
         subtitle="Upcoming fixtures, recent results and season numbers for the senior team."
+        image={matchesHero}
+        imageAlt="Batsman and fielders during a match"
       />
 
       {/* Upcoming */}

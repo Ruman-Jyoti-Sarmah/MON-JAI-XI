@@ -11,6 +11,7 @@ import {
   isValidPhone,
 } from '../components/FormKit';
 import useForm from '../hooks/useForm';
+import challengeHero from '../assets/photos/challenge-hero.jpg';
 import { todayISO } from '../utils/format';
 
 const INITIAL_VALUES = {
@@ -56,6 +57,8 @@ export default function Challenge() {
         title="Think Your Team"
         accent="Can Beat Us?"
         subtitle="Fill the challenge form below. Our team will review it and get back to you to fix the match."
+        image={challengeHero}
+        imageAlt="Cricketer diving to catch a ball"
       />
 
       <section className="section" style={{ paddingTop: 24 }}>

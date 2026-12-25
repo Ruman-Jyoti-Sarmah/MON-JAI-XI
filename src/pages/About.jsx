@@ -10,6 +10,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import logo from '../assets/MON-JAI-XI-Logo.jpeg';
+import aboutStory from '../assets/photos/about-story.jpg';
 import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
@@ -26,6 +27,8 @@ export default function About() {
         title="The Story Of"
         accent="MON-JAI-XI"
         subtitle="A cricket community from Assam, built around sport, culture, education and community work."
+        image={aboutStory}
+        imageAlt="Cricket match in action"
       />
 
       {/* Story */}

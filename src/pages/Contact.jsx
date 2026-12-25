@@ -9,6 +9,7 @@ import {
   isValidEmail,
 } from '../components/FormKit';
 import useForm from '../hooks/useForm';
+import contactHero from '../assets/photos/contact-hero.jpg';
 import { CONTACT } from '../data/siteData';
 
 const INITIAL_VALUES = {
@@ -41,6 +42,8 @@ export default function Contact() {
         title="Let's Talk"
         accent="Cricket"
         subtitle="Questions about registration, branches, scholarships or sponsorship? Write to us."
+        image={contactHero}
+        imageAlt="River and green hills in Assam"
       />
 
       <section className="section" style={{ paddingTop: 24 }}>

@@ -5,6 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
+import playersHero from '../assets/photos/players-hero.jpg';
 import { PLAYERS } from '../data/siteData';
 import { initials } from '../utils/format';
 
@@ -32,6 +33,8 @@ export default function Players() {
         title="Our"
         accent="squad"
         subtitle="The players who wear the MON-JAI-XI jersey."
+        image={playersHero}
+        imageAlt="Batter playing a shot"
       />
 
       <section className="section" style={{ paddingTop: 24 }}>

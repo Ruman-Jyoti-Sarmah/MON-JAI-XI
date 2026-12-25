@@ -12,6 +12,7 @@ import {
   isValidPhone,
 } from '../components/FormKit';
 import useForm from '../hooks/useForm';
+import sponsorsHero from '../assets/photos/sponsors-hero.jpg';
 
 const TIERS = [
   {
@@ -89,6 +90,8 @@ export default function Sponsors() {
         title="Partner with"
         accent="MON-JAI-XI"
         subtitle="Your support helps us run tournaments, scholarship exams and community work. Fill the form below to become a sponsor."
+        image={sponsorsHero}
+        imageAlt="Local cricket match on a village ground"
       />
 
       {/* Tiers */}

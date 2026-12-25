@@ -4,6 +4,7 @@ import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
+import branchesHero from '../assets/photos/branches-hero.jpg';
 import { BRANCHES } from '../data/siteData';
 
 export default function Branches() {
@@ -14,6 +15,8 @@ export default function Branches() {
         title="Our"
         accent="branches"
         subtitle="Eight branches in Assam and Meghalaya. Find the one closest to you."
+        image={branchesHero}
+        imageAlt="Tea garden in Assam"
       />
 
       <section className="section" style={{ paddingTop: 24 }}>
