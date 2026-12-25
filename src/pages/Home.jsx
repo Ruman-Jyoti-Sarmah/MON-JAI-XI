@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import {
   ArrowRight,
   CheckCircle2,
-  Clock,
   GraduationCap,
   HeartHandshake,
   MapPin,
@@ -19,8 +18,8 @@ import Counter from '../components/Counter';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
 import MatchCenter from '../components/MatchCenter';
-import { STATS, PILLARS, UPCOMING_MATCHES, BRANCHES, MANAGEMENT } from '../data/siteData';
-import { dateParts, getUpcomingMatches } from '../utils/format';
+import { STATS, PILLARS, BRANCHES, MANAGEMENT } from '../data/siteData';
+import { dateParts } from '../utils/format';
 
 const PILLAR_ICONS = [Trophy, Palette, GraduationCap, HeartHandshake];
 
@@ -34,8 +33,6 @@ const fadeUp = {
 };
 
 export default function Home() {
-  const upcomingMatches = getUpcomingMatches(UPCOMING_MATCHES);
-
   return (
     <>
       {/* ---------- Hero ---------- */}
@@ -105,7 +102,7 @@ export default function Home() {
       </section>
 
       {/* ---------- Match Center (today / next match) ---------- */}
-      <MatchCenter matches={UPCOMING_MATCHES} />
+      <MatchCenter />
 
       {/* ---------- Stats ---------- */}
       <section className="section-sm">
@@ -187,59 +184,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- Upcoming matches ---------- */}
-      <section className="section" style={{ paddingTop: 0 }}>
-        <div className="container">
-          <SectionHeading
-            eyebrow="Fixtures"
-            title="Upcoming"
-            accent="matches"
-            subtitle="Next matches for the senior team. Come to the ground and support us."
-          />
-          <div className="match-list">
-            {upcomingMatches.length === 0 && (
-              <p className="empty-note">
-                No upcoming matches right now. New fixtures will be announced soon.
-              </p>
-            )}
-            {upcomingMatches.slice(0, 3).map((match, i) => {
-              const d = dateParts(match.date);
-              return (
-                <Reveal key={`${match.title}-${match.date}`} delay={i * 0.08}>
-                  <div className="match-card">
-                    <div className="match-date">
-                      <div className="day">{d.day}</div>
-                      <div className="month">{d.month}</div>
-                    </div>
-                    <div>
-                      <h3 className="match-title">{match.title}</h3>
-                      <div className="match-meta">
-                        <span>
-                          <MapPin size={15} /> {match.venue}
-                        </span>
-                        <span>
-                          <Clock size={15} /> {match.time}
-                        </span>
-                        <span>
-                          <Trophy size={15} /> {match.format} · {match.type}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="match-badge-wrap">
-                      <span className="match-badge">{match.format}</span>
-                    </div>
-                  </div>
-                </Reveal>
-              );
-            })}
-          </div>
-          <div style={{ textAlign: 'center', marginTop: 36 }}>
-            <Link to="/matches" className="btn btn-ghost">
-              View All Matches & Results <ArrowRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
 
       {/* ---------- Leadership preview ---------- */}
       <section className="section" style={{ paddingTop: 0 }}>
