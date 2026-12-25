@@ -152,7 +152,7 @@ export default function MatchCenter({ matches }) {
 
             <div className="mc-side">
               <div className="mc-countdown-title">
-                {todayMatch ? (started ? 'Match Time' : 'Starts In') : 'Countdown To Next Match'}
+                Next Matches Schedule... Revealing Soon
               </div>
               {todayMatch && started ? (
                 <div className="mc-live-card">
