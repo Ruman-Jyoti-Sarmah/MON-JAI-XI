@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom';
 import Reveal from './Reveal';
 
 export default function CTABand({
-  title = 'Ready to be part of',
-  accent = 'MON-JAI-XI?',
-  text = 'Join as a player, challenge us on the field, or become a sponsor. Every hand makes the community stronger.',
+  title = 'Be part of',
+  accent = 'MON-JAI-XI',
+  text = 'Join as a player, challenge us on the field or become a sponsor. Send a form and someone from the team will get back to you.',
 }) {
   return (
     <section className="section-sm">

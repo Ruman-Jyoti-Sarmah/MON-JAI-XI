@@ -10,9 +10,9 @@ export default function Team() {
     <>
       <PageHero
         eyebrow="Team Management"
-        title="The Leaders Of"
-        accent="Mon-Jai-Xi"
-        subtitle="Meet the people who guide our community with vision, discipline and heart."
+        title="The people behind"
+        accent="MON-JAI-XI"
+        subtitle="The core team, advisors and branch staff who run MON-JAI-XI."
       />
 
       {/* Core management */}
@@ -20,9 +20,9 @@ export default function Team() {
         <div className="container">
           <SectionHeading
             eyebrow="Core Team"
-            title="Management &"
-            accent="Board"
-            subtitle="The core leadership that runs MON-JAI-XI across every branch."
+            title="Management"
+            accent="and board"
+            subtitle="The core team that runs MON-JAI-XI."
           />
           <div className="team-grid">
             {MANAGEMENT.map((person, i) => (
@@ -46,7 +46,7 @@ export default function Team() {
             eyebrow="Guidance"
             title="Our"
             accent="Advisors"
-            subtitle="Experienced voices who help us make the right decisions."
+            subtitle="They help us make the right calls."
           />
           <div className="advisor-grid">
             {ADVISORS.map((advisor, i) => (
@@ -74,9 +74,9 @@ export default function Team() {
         <div className="container">
           <SectionHeading
             eyebrow="Branch Support Staff"
-            title="Our Branch"
-            accent="Support Staff"
-            subtitle="Every branch has a dedicated team that keeps MON-JAI-XI running smoothly."
+            title="Branch"
+            accent="support staff"
+            subtitle="Each branch has its own president and secretary."
           />
           <div className="staff-grid">
             {SUPPORT_STAFF.map((staff, i) => (
@@ -110,9 +110,9 @@ export default function Team() {
       </section>
 
       <CTABand
-        title="Want To Join The"
-        accent="Team?"
-        text="Players, coaches and volunteers are always welcome in the MON-JAI-XI family."
+        title="Want to join the"
+        accent="team?"
+        text="Players, coaches and volunteers are welcome."
       />
     </>
   );

@@ -34,7 +34,7 @@ export default function Matches() {
         eyebrow="Matches"
         title="Fixtures &"
         accent="Results"
-        subtitle="Follow every MON-JAI-XI match — from upcoming fixtures to recent results and season records."
+        subtitle="Upcoming fixtures, recent results and season numbers for the senior team."
       />
 
       {/* Upcoming */}
@@ -183,9 +183,9 @@ export default function Matches() {
       </section>
 
       <CTABand
-        title="Want To Play"
-        accent="Against Us?"
-        text="Send us a challenge with your team details and preferred date. We are always ready for a good match."
+        title="Challenge"
+        accent="MON-JAI-XI"
+        text="Send your team details and a preferred date through the challenge form."
       />
     </>
   );

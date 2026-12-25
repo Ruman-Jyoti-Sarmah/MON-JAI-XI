@@ -28,19 +28,19 @@ export default function Players() {
   return (
     <>
       <PageHero
-        eyebrow="Our Squad"
-        title="The Warriors Of"
-        accent="Mon-Jai-Xi"
-        subtitle="Meet the players who wear the navy and gold with pride. Every name here has earned the jersey."
+        eyebrow="Players"
+        title="Our"
+        accent="squad"
+        subtitle="The players who wear the MON-JAI-XI jersey."
       />
 
       <section className="section" style={{ paddingTop: 24 }}>
         <div className="container">
           <SectionHeading
             eyebrow="Squad"
-            title="Current"
-            accent="Players"
-            subtitle={`${PLAYERS.length} players in the main squad. Select a role to filter.`}
+            title="Main"
+            accent="squad"
+            subtitle={`${PLAYERS.length} players in the main squad. Filter by role.`}
           />
 
           <div className="player-tabs" role="tablist" aria-label="Filter players by role">
@@ -74,7 +74,7 @@ export default function Players() {
                     {player.photo ? (
                       <img
                         src={player.photo}
-                        alt={`${player.name} — MON-JAI-XI ${player.role}`}
+                        alt={`${player.name}, ${player.role}`}
                         loading="lazy"
                       />
                     ) : (
@@ -105,9 +105,9 @@ export default function Players() {
       </section>
 
       <CTABand
-        title="Think You Can Play"
-        accent="With Us?"
-        text="Register for trials or challenge the team directly. Talent is always welcome."
+        title="Want to play"
+        accent="with us?"
+        text="Fill the registration form and our branch team will contact you."
       />
     </>
   );

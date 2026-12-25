@@ -25,7 +25,7 @@ export default function About() {
         eyebrow="About Us"
         title="The Story Of"
         accent="MON-JAI-XI"
-        subtitle="India's largest cricket community — built on passion, culture, education and the promise to always stand by our people."
+        subtitle="A cricket community from Assam, built around sport, culture, education and community work."
       />
 
       {/* Story */}
@@ -35,22 +35,21 @@ export default function About() {
             <Reveal className="split-text">
               <span className="eyebrow">Our Story</span>
               <h2 className="section-title">
-                From A Local Ground To A <span className="accent">National Family.</span>
+                From one ground in Pathsala to <span className="accent">eight branches.</span>
               </h2>
               <p>
-                MON-JAI-XI began the way every great team begins — with friends, a shared love
-                for cricket and the belief that sport can change lives. What started as one
-                team in Pathsala has grown into a community spread across{' '}
+                MON-JAI-XI started in Pathsala with a group of friends who loved cricket. What
+                began as one team has grown into a community with{' '}
                 <strong>eight branches</strong> in Assam and Meghalaya.
               </p>
               <p>
-                But cricket was never the only goal. Along with every match, we made a promise:
-                to protect our <strong>culture</strong>, to support <strong>education</strong>{' '}
-                and to stand with our community in times of trouble.
+                Cricket is not our only goal. Along with every match, we work to keep our{' '}
+                <strong>culture</strong> alive, support <strong>education</strong> and stand with
+                our community when times are hard.
               </p>
               <p>
-                That promise is why we run scholarship exams for students, celebrate our
-                traditions together and step forward whenever our people need us.
+                That is why we run scholarship exams for students, celebrate our festivals
+                together and help out whenever our people need us.
               </p>
             </Reveal>
             <Reveal className="split-media" delay={0.15}>
@@ -71,8 +70,7 @@ export default function About() {
                 </div>
                 <h3>Our Mission</h3>
                 <p style={{ marginBottom: 14 }}>
-                  To give every young person a platform to play, learn and lead — on the cricket
-                  field and beyond it.
+                  To give young people a place to play, learn and lead, on the field and off it.
                 </p>
                 <ul className="check-list">
                   <li>
@@ -94,8 +92,8 @@ export default function About() {
                 </div>
                 <h3>Our Vision</h3>
                 <p style={{ marginBottom: 14 }}>
-                  To become the largest and most respected cricket community in India — where
-                  every city has a MON-JAI-XI family.
+                  To grow into a respected cricket community across India, with a MON-JAI-XI
+                  branch in every district.
                 </p>
                 <ul className="check-list">
                   <li>
@@ -146,8 +144,8 @@ export default function About() {
                 Education Comes <span>First.</span>
               </h3>
               <p>
-                Our scholarship exam helps young players chase their dreams without leaving the
-                classroom behind. Ask your branch about the next exam.
+                Our scholarship exam supports young players with their studies. Ask your branch
+                about the next exam.
               </p>
             </div>
             <Link to="/contact" className="btn btn-gold">
@@ -161,10 +159,10 @@ export default function About() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <SectionHeading
-            eyebrow="Journey"
-            title="Achievements &"
-            accent="Milestones"
-            subtitle="A few moments from our journey so far."
+            eyebrow="Achievements"
+            title="What we have"
+            accent="won so far"
+            subtitle="A few titles from the last few seasons."
           />
           <div className="timeline">
             {ACHIEVEMENTS.map((item, i) => (
@@ -181,9 +179,9 @@ export default function About() {
       </section>
 
       <CTABand
-        title="Be Part Of The"
-        accent="Next Chapter"
-        text="Whether you are a player, a student, a supporter or a sponsor — there is a place for you here."
+        title="Play, study or support with"
+        accent="MON-JAI-XI"
+        text="Players, students, supporters and sponsors are all welcome here."
       />
     </>
   );

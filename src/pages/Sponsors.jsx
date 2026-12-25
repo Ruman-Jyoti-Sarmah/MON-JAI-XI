@@ -86,9 +86,9 @@ export default function Sponsors() {
     <>
       <PageHero
         eyebrow="Sponsorship"
-        title="Partner With"
-        accent="Mon-Jai-Xi"
-        subtitle="Your support helps us run tournaments, scholarship exams and community service. Fill the form below to become a sponsor."
+        title="Partner with"
+        accent="MON-JAI-XI"
+        subtitle="Your support helps us run tournaments, scholarship exams and community work. Fill the form below to become a sponsor."
       />
 
       {/* Tiers */}
@@ -98,7 +98,7 @@ export default function Sponsors() {
             eyebrow="Sponsorship Options"
             title="Ways To"
             accent="Support Us"
-            subtitle="Choose the partnership that fits your brand and your goals."
+            subtitle="Pick the partnership that fits your brand."
           />
           <div className="team-grid">
             {TIERS.map((tier, i) => {
@@ -111,11 +111,7 @@ export default function Sponsors() {
                       textAlign: 'left',
                       height: '100%',
                       ...(tier.featured
-                        ? {
-                            borderColor: 'rgba(248, 181, 0, 0.55)',
-                            background:
-                              'linear-gradient(170deg, rgba(248,181,0,0.18), rgba(255,255,255,0.02))',
-                          }
+                        ? { borderColor: '#d3c9b4', background: 'var(--bg-soft)' }
                         : {}),
                     }}
                   >

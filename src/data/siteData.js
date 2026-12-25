@@ -199,7 +199,7 @@ export const PILLARS = [
   },
   {
     title: 'Community',
-    text: 'In floods, in loss, in hard times — MON-JAI-XI stands with its people first, always.',
+    text: 'In floods, in loss and in hard times, we stand with our people first.'
   },
 ];
 

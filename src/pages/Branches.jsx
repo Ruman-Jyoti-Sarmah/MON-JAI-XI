@@ -11,9 +11,9 @@ export default function Branches() {
     <>
       <PageHero
         eyebrow="Our Branches"
-        title="Mon-Jai-Xi"
-        accent="Branches"
-        subtitle="Eight branches, one family. Find your nearest branch and become part of the movement."
+        title="Our"
+        accent="branches"
+        subtitle="Eight branches in Assam and Meghalaya. Find the one closest to you."
       />
 
       <section className="section" style={{ paddingTop: 24 }}>
@@ -93,8 +93,8 @@ export default function Branches() {
       </section>
 
       <CTABand
-        title="Your City. Your Team."
-        accent="Your Mon-Jai-Xi."
+        title="Start a branch in"
+        accent="your city"
         text="Register as a player from any city, or contact us to start a new branch where you live."
       />
     </>

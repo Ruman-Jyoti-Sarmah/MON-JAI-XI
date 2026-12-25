@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
-  CalendarDays,
   CheckCircle2,
   Clock,
   GraduationCap,
@@ -21,16 +20,6 @@ import CTABand from '../components/CTABand';
 import MatchCenter from '../components/MatchCenter';
 import { STATS, PILLARS, UPCOMING_MATCHES, BRANCHES, MANAGEMENT } from '../data/siteData';
 import { dateParts, getUpcomingMatches } from '../utils/format';
-
-const TICKER_ITEMS = [
-  "India's Largest Cricket Community",
-  '8 Branches & Growing',
-  'Cricket · Culture · Education',
-  'Scholarship Exams',
-  'Community First, Always',
-  'Challenge Us On The Field',
-  'Join The MON-JAI-XI Family',
-];
 
 const PILLAR_ICONS = [Trophy, Palette, GraduationCap, HeartHandshake];
 
@@ -61,7 +50,6 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <span className="dot" />
               India&apos;s Largest Cricket Community
             </motion.span>
 
@@ -71,10 +59,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             >
-              <span className="line">
-                MON-JAI-<span className="gold">XI</span>
-              </span>
-              <span className="line">One Family.</span>
+              MON-JAI-<span className="gold">XI</span>
             </motion.h1>
 
             <motion.p
@@ -83,9 +68,9 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.25 }}
             >
-              More than a cricket team. We are a movement of{' '}
-              <strong>cricket, culture, education and community</strong> — standing strong with
-              our people in every inning of life.
+              We are a cricket community from Pathsala, Assam, with eight branches across
+              Assam and Meghalaya. We play tournaments, run <strong>scholarship exams</strong>{' '}
+              and help our people when they need it.
             </motion.p>
 
             <motion.div
@@ -123,18 +108,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- Ticker ---------- */}
-      <div className="ticker" aria-hidden="true">
-        <div className="ticker-track">
-          {[...TICKER_ITEMS, ...TICKER_ITEMS].map((item, i) => (
-            <span className="ticker-item" key={`${item}-${i}`}>
-              {item}
-              <span className="star">★</span>
-            </span>
-          ))}
-        </div>
-      </div>
-
       {/* ---------- Match Center (today / next match) ---------- */}
       <MatchCenter matches={UPCOMING_MATCHES} />
 
@@ -163,16 +136,15 @@ export default function Home() {
             <Reveal className="split-text">
               <span className="eyebrow">Who We Are</span>
               <h2 className="section-title">
-                More Than A Game. <span className="accent">A Way Of Life.</span>
+                A cricket family of <span className="accent">eight branches.</span>
               </h2>
               <p>
-                <strong>MON-JAI-XI</strong> started with a bat, a ball and a big dream. Today it
-                is India&apos;s largest cricket community — a family that plays hard on the field
-                and works even harder for its people off it.
+                <strong>MON-JAI-XI</strong> started in Pathsala with a bat, a ball and a group of
+                friends. Today we have eight branches across Assam and Meghalaya.
               </p>
               <p>
-                From local tournaments to scholarship exams, from cultural nights to standing
-                beside families in difficult times — we show up, every single time.
+                We play local tournaments, run scholarship exams for students, celebrate our
+                culture together and help families when times are hard.
               </p>
               <ul className="check-list">
                 <li>
@@ -200,7 +172,7 @@ export default function Home() {
             </Reveal>
           </div>
 
-          <div className="pillars-grid" style={{ marginTop: 72 }}>
+          <div className="pillars-grid" style={{ marginTop: 56 }}>
             {PILLARS.map((pillar, i) => {
               const Icon = PILLAR_ICONS[i];
               return (
@@ -225,8 +197,8 @@ export default function Home() {
           <SectionHeading
             eyebrow="Fixtures"
             title="Upcoming"
-            accent="Matches"
-            subtitle="Come cheer for the team. Every match is a festival for our community."
+            accent="matches"
+            subtitle="Next matches for the senior team. Come to the ground and support us."
           />
           <div className="match-list">
             {upcomingMatches.length === 0 && (
@@ -277,10 +249,10 @@ export default function Home() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <SectionHeading
-            eyebrow="Leadership"
-            title="The Minds Behind"
-            accent="The Mission"
-            subtitle="A team of young leaders who carry MON-JAI-XI forward with vision and heart."
+            eyebrow="Team Management"
+            title="People behind"
+            accent="MON-JAI-XI"
+            subtitle="The team that handles the squad, the branches and the community work."
           />
           <div className="team-grid">
             {MANAGEMENT.map((person, i) => (
@@ -305,10 +277,10 @@ export default function Home() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <SectionHeading
-            eyebrow="Our Presence"
-            title="Eight Branches."
-            accent="One Family."
-            subtitle="From Pathsala to Shillong, MON-JAI-XI is growing city by city."
+            eyebrow="Branches"
+            title="Where we"
+            accent="play"
+            subtitle="Eight branches in Assam and Meghalaya. We are also open to new cities."
           />
           <div className="cards-grid">
             {BRANCHES.slice(0, 4).map((branch, i) => (
@@ -335,7 +307,7 @@ export default function Home() {
       </section>
 
       {/* ---------- CTA ---------- */}
-      <CTABand title="Your Game. Your City." accent="Your MON-JAI-XI." />
+      <CTABand title="Join or support" accent="MON-JAI-XI" />
     </>
   );
 }

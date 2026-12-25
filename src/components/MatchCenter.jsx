@@ -119,7 +119,7 @@ export default function MatchCenter({ matches }) {
                     No Match Today. <span>Next Match {relative}.</span>
                   </h2>
                   <p className="mc-text">
-                    {match.title} — {d.weekday}, {d.full} at {match.time}. Save the date and come
+                    {match.title} on {d.weekday}, {d.full} at {match.time}. Save the date and come
                     support the team.
                   </p>
                 </>

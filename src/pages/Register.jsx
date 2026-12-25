@@ -59,8 +59,8 @@ export default function Register() {
     <>
       <PageHero
         eyebrow="Player Registration"
-        title="Wear The Navy"
-        accent="And Gold"
+        title="Player"
+        accent="registration"
         subtitle="Fill the form below to register for MON-JAI-XI trials. Our branch team will contact you."
       />
 
@@ -241,7 +241,7 @@ export default function Register() {
                           <TextAreaField
                             label="Why do you want to join MON-JAI-XI?"
                             name="message"
-                            placeholder="Tell us about your cricket journey, achievements or anything else..."
+                            placeholder="Tell us about your cricket experience, achievements or anything else..."
                             value={values.message}
                             onChange={handleChange}
                           />
@@ -276,7 +276,7 @@ export default function Register() {
             <Reveal delay={0.12}>
               <div className="side-card">
                 <h3>How It Works</h3>
-                <p>Your journey with MON-JAI-XI starts in three simple steps.</p>
+                <p>Registration takes three simple steps.</p>
                 <ul className="check-list">
                   <li>
                     <CheckCircle2 size={18} /> Submit this registration form
