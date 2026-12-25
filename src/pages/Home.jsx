@@ -19,7 +19,6 @@ import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
 import MatchCenter from '../components/MatchCenter';
 import { STATS, PILLARS, BRANCHES, MANAGEMENT } from '../data/siteData';
-import { dateParts } from '../utils/format';
 
 const PILLAR_ICONS = [Trophy, Palette, GraduationCap, HeartHandshake];
 
