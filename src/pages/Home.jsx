@@ -67,9 +67,8 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.25 }}
             >
-              We are a cricket community from Pathsala, Assam, with eight branches across
-              Assam and Meghalaya. We play tournaments, run <strong>scholarship exams</strong>{' '}
-              and help our people when they need it.
+              We are Largest Cricket Community in India with eight branches till now across
+              Assam and many states of India and soon going globally.
             </motion.p>
 
             <motion.div
@@ -98,9 +97,7 @@ export default function Home() {
               <span className="hero-trust-item">
                 <Users size={18} /> 300+ Players
               </span>
-              <span className="hero-trust-item">
-                <GraduationCap size={18} /> Scholarship Exams
-              </span>
+
             </motion.div>
           </div>
 
