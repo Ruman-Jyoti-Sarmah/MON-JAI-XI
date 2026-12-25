@@ -39,8 +39,9 @@ export default function Navbar() {
     };
   }, [open]);
 
-  const isHome = location.pathname === '/';
-  const overlay = isHome && !scrolled && !open;
+  const HERO_PATHS = ['/', '/about', '/team', '/players', '/matches', '/branches', '/register', '/challenge', '/sponsors', '/contact'];
+  const hasHero = HERO_PATHS.includes(location.pathname);
+  const overlay = hasHero && !scrolled && !open;
 
   return (
     <>
