@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { Mail, MapPin, Phone, MessageSquare } from 'lucide-react';
+import { Mail, MapPin, MessageSquare } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import {
@@ -161,15 +161,6 @@ export default function Contact() {
                   <div>
                     <h4>Email Us</h4>
                     <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-                  </div>
-                </div>
-                <div className="info-card">
-                  <div className="info-icon">
-                    <Phone size={20} />
-                  </div>
-                  <div>
-                    <h4>Call Us</h4>
-                    <a href={`tel:${CONTACT.phone.replace(/\s/g, '')}`}>{CONTACT.phone}</a>
                   </div>
                 </div>
                 <div className="info-card">

@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import {
   MapPin,
   Mail,
-  Phone,
   Instagram,
   Facebook,
   Youtube,
@@ -90,10 +89,6 @@ export default function Footer() {
             <div className="footer-contact-row">
               <Mail size={16} />
               <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-            </div>
-            <div className="footer-contact-row">
-              <Phone size={16} />
-              <a href={`tel:${CONTACT.phone.replace(/\s/g, '')}`}>{CONTACT.phone}</a>
             </div>
             <p className="footer-about" style={{ fontSize: '0.84rem', marginTop: 8 }}>
               Want a MON-JAI-XI branch in your city? Write to us.

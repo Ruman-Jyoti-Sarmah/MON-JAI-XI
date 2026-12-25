@@ -211,7 +211,6 @@ export const ACHIEVEMENTS = [
 ];
 
 export const CONTACT = {
-  email: 'hello@monjaixi.in',
-  phone: '+91 00000 00000',
+  email: 'monjaixi@gmail.com',
   location: 'Pathsala, Bajali, Assam, India',
 };
