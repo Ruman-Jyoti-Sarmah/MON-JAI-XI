@@ -162,8 +162,8 @@ export default function Sponsors() {
                       <Icon size={24} />
                     </div>
                     {tier.featured && (
-                      <span className="player-tag" style={{ marginTop: 0, marginBottom: 12 }}>
-                        <Star size={11} style={{ verticalAlign: '-1px', marginRight: 4 }} />
+                      <span className="tier-badge">
+                        <Star size={11} />
                         Most Popular
                       </span>
                     )}

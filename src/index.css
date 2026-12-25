@@ -1523,6 +1523,22 @@ ul {
   text-transform: uppercase;
 }
 
+.tier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  padding: 4px 10px;
+  margin-bottom: 12px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f6b100, #ea9f00);
+  color: #1a1712;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 .player-body {
   padding: 15px 16px 18px;
 }
