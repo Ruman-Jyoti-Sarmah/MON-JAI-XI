@@ -76,7 +76,7 @@ export default function Matches() {
                 </p>
               </div>
               <div className="mc-side">
-                <div className="mc-countdown-title">Revealing In</div>
+                <div className="mc-countdown-title">Next Matches Schedule... Revealing Soon</div>
                 <Countdown target={target} />
               </div>
             </div>
