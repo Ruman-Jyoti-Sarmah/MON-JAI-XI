@@ -13,6 +13,7 @@ import {
   Users,
 } from 'lucide-react';
 import logo from '../assets/MON-JAI-XI-Logo.jpeg';
+import heroBg from '../assets/hero-background.jpg';
 import Reveal from '../components/Reveal';
 import Counter from '../components/Counter';
 import SectionHeading from '../components/SectionHeading';
@@ -38,9 +39,7 @@ export default function Home() {
   return (
     <>
       {/* ---------- Hero ---------- */}
-      <section className="hero">
-        <div className="hero-glow g1" />
-        <div className="hero-glow g2" />
+      <section className="hero" style={{ backgroundImage: `url(${heroBg})` }}>
 
         <div className="container hero-inner">
           <div className="hero-content">

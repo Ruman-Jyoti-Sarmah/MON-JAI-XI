@@ -425,8 +425,32 @@ ul {
 
 .hero {
   position: relative;
-  padding: calc(var(--nav-h) + 80px) 0 72px;
+  display: flex;
+  align-items: center;
+  min-height: 620px;
+  padding: calc(var(--nav-h) + 84px) 0 84px;
   overflow: hidden;
+  background-color: #0a1224;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 10, 22, 0.9) 0%,
+    rgba(6, 10, 22, 0.72) 50%,
+    rgba(6, 10, 22, 0.4) 100%
+  );
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-glow {
@@ -451,7 +475,7 @@ ul {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold-bright);
+  color: var(--gold-light);
   margin-bottom: 16px;
 }
 
@@ -465,7 +489,7 @@ ul {
   font-size: clamp(2.5rem, 6.4vw, 4.4rem);
   line-height: 1.06;
   letter-spacing: -0.035em;
-  color: var(--text);
+  color: #ffffff;
 }
 
 .hero-title .line {
@@ -473,19 +497,19 @@ ul {
 }
 
 .hero-title .gold {
-  color: var(--gold-bright);
+  color: var(--gold-light);
 }
 
 .hero-sub {
   margin: 18px 0 0;
   max-width: 580px;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 1.05rem;
   line-height: 1.75;
 }
 
 .hero-sub strong {
-  color: var(--text);
+  color: #ffffff;
   font-weight: 700;
 }
 
@@ -496,10 +520,21 @@ ul {
   gap: 12px;
 }
 
+.hero .btn-outline {
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hero .btn-outline:hover {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
+}
+
 .hero-trust {
   margin-top: 36px;
   padding-top: 20px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
   display: flex;
   flex-wrap: wrap;
   gap: 24px;
@@ -509,13 +544,13 @@ ul {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 0.88rem;
   font-weight: 600;
 }
 
 .hero-trust-item svg {
-  color: var(--gold-bright);
+  color: var(--gold-light);
   flex-shrink: 0;
 }
 
@@ -2038,6 +2073,13 @@ input[type='date'].input {
     grid-template-columns: 1fr;
     gap: 22px;
     padding: 24px 20px;
+  }
+  .hero {
+    min-height: 0;
+    padding: calc(var(--nav-h) + 64px) 0 60px;
+  }
+  .hero::before {
+    background: rgba(6, 10, 22, 0.78);
   }
 }
 
