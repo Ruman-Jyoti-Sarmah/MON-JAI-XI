@@ -77,20 +77,6 @@ body::before {
     #ffffff;
 }
 
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(160, 112, 10, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(160, 112, 10, 0.05) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse at 50% 0%, black 20%, transparent 72%);
-  -webkit-mask-image: radial-gradient(ellipse at 50% 0%, black 20%, transparent 72%);
-}
-
 img {
   max-width: 100%;
   display: block;
