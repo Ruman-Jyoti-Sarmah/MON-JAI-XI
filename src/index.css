@@ -1176,6 +1176,81 @@ ul {
   line-height: 1.7;
 }
 
+/* =========================================================
+   Sponsors (current partners)
+   ========================================================= */
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.sponsor-card {
+  height: 100%;
+  padding: 24px 24px 28px;
+  border-radius: var(--radius-lg);
+  background: #ffffff;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.sponsor-card:hover {
+  transform: translateY(-5px);
+  border-color: #e6d5ae;
+  box-shadow: var(--shadow-md);
+}
+
+.sponsor-logo {
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+  background: #ffffff;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.sponsor-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sponsor-logo.dark {
+  background: #0a0a0c;
+  border-color: #1d1d22;
+  padding: 0;
+}
+
+.sponsor-logo.dark img {
+  object-fit: cover;
+}
+
+.sponsor-card .person-bio {
+  margin-bottom: 16px;
+}
+
+.sponsor-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.sponsor-link:hover {
+  color: var(--gold-soft);
+}
+
 .advisor-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -2276,7 +2351,8 @@ input[type='date'].input {
   .players-grid,
   .pillars-grid,
   .team-grid,
-  .staff-grid {
+  .staff-grid,
+  .sponsor-grid {
     grid-template-columns: 1fr;
   }
   .players-grid {

@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { CheckCircle2, Handshake, Medal, Star, Trophy } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Handshake, Medal, Star, Trophy } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
@@ -13,6 +13,7 @@ import {
 } from '../components/FormKit';
 import useForm from '../hooks/useForm';
 import sponsorsHero from '../assets/photos/sponsors-hero.jpg';
+import { SPONSORS } from '../data/siteData';
 
 const TIERS = [
   {
@@ -94,8 +95,44 @@ export default function Sponsors() {
         imageAlt="Local cricket match on a village ground"
       />
 
-      {/* Tiers */}
+      {/* Our sponsors */}
       <section className="section" style={{ paddingTop: 24 }}>
+        <div className="container">
+          <SectionHeading
+            eyebrow="Our Sponsors"
+            title="Brands That"
+            accent="Back Us"
+            subtitle="The partners who support MON-JAI-XI on and off the ground."
+          />
+          <div className="sponsor-grid">
+            {SPONSORS.map((sponsor, i) => (
+              <Reveal key={sponsor.name} delay={i * 0.08}>
+                <div className="sponsor-card">
+                  <div className={`sponsor-logo ${sponsor.tone === 'dark' ? 'dark' : ''}`}>
+                    <img src={sponsor.logo} alt={`${sponsor.name} logo`} />
+                  </div>
+                  <span className="person-role">{sponsor.role}</span>
+                  <h3 className="person-name">{sponsor.name}</h3>
+                  <p className="person-bio">{sponsor.description}</p>
+                  {sponsor.website && (
+                    <a
+                      href={sponsor.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="sponsor-link"
+                    >
+                      Visit website <ArrowUpRight size={16} />
+                    </a>
+                  )}
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Tiers */}
+      <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <SectionHeading
             eyebrow="Sponsorship Options"

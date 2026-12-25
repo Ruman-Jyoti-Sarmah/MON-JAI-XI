@@ -96,7 +96,7 @@ export default function Home() {
                 <ShieldCheck size={18} /> 8 Branches
               </span>
               <span className="hero-trust-item">
-                <Users size={18} /> 150+ Players
+                <Users size={18} /> 300+ Players
               </span>
               <span className="hero-trust-item">
                 <GraduationCap size={18} /> Scholarship Exams

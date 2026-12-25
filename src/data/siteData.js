@@ -1,15 +1,39 @@
 // Central content file for MON-JAI-XI.
 // Edit the data below to update the website. No component changes are needed.
 
+import camatrixLogo from '../assets/sponsors/camatrix.jpeg';
+import shadowTechxLogo from '../assets/sponsors/shadow-techx.jpeg';
+
 export const BRANCHES = [
-  { name: 'Pathsala Branch', city: 'Pathsala, Bajali', state: 'Assam', founded: '2019', players: 32 },
-  { name: 'Haripur Branch', city: 'Haripur, Bajali', state: 'Assam', founded: '2020', players: 24 },
-  { name: 'Nalbari Branch', city: 'Nalbari', state: 'Assam', founded: '2021', players: 28 },
-  { name: 'Nalbari Junior Branch', city: 'Nalbari', state: 'Assam', founded: '2022', players: 22 },
-  { name: 'Barkura Branch', city: 'Barkura, Nalbari', state: 'Assam', founded: '2021', players: 20 },
-  { name: 'Adabari Branch', city: 'Adabari, Guwahati', state: 'Assam', founded: '2022', players: 26 },
-  { name: 'Maligaon Branch', city: 'Maligaon, Guwahati', state: 'Assam', founded: '2022', players: 25 },
-  { name: 'Shillong Branch', city: 'Shillong', state: 'Meghalaya', founded: '2023', players: 18 },
+  { name: 'Pathsala Branch', city: 'Pathsala, Bajali', state: 'Assam', founded: '2019', players: 46 },
+  { name: 'Haripur Branch', city: 'Haripur, Bajali', state: 'Assam', founded: '2020', players: 38 },
+  { name: 'Nalbari Branch', city: 'Nalbari', state: 'Assam', founded: '2021', players: 42 },
+  { name: 'Nalbari Junior Branch', city: 'Nalbari', state: 'Assam', founded: '2022', players: 36 },
+  { name: 'Barkura Branch', city: 'Barkura, Nalbari', state: 'Assam', founded: '2021', players: 30 },
+  { name: 'Adabari Branch', city: 'Adabari, Guwahati', state: 'Assam', founded: '2022', players: 40 },
+  { name: 'Maligaon Branch', city: 'Maligaon, Guwahati', state: 'Assam', founded: '2022', players: 38 },
+  { name: 'Shillong Branch', city: 'Shillong', state: 'Meghalaya', founded: '2023', players: 30 },
+];
+
+export const SPONSORS = [
+  {
+    name: 'Shadow Techx',
+    role: 'Tech Partner',
+    description:
+      'Our technology partner. Shadow Techx builds and maintains the digital side of MON-JAI-XI.',
+    logo: shadowTechxLogo,
+    website: 'https://shadowtechx.vercel.app',
+    tone: 'light',
+  },
+  {
+    name: 'Camatrix',
+    role: 'Upcoming Brand',
+    description:
+      'An upcoming brand and a proud supporter of MON-JAI-XI and its community work.',
+    logo: camatrixLogo,
+    website: '',
+    tone: 'dark',
+  },
 ];
 
 export const MANAGEMENT = [
@@ -179,7 +203,7 @@ export const RESULTS = [
 
 export const STATS = [
   { value: 8, suffix: '', label: 'Branches' },
-  { value: 150, suffix: '+', label: 'Players' },
+  { value: 300, suffix: '+', label: 'Players' },
   { value: 45, suffix: '+', label: 'Trophies & Titles' },
   { value: 200, suffix: '+', label: 'Matches Played' },
 ];

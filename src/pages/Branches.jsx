@@ -89,7 +89,7 @@ export default function Branches() {
               <MapPin size={18} /> 8 Branches across Assam &amp; Meghalaya
             </span>
             <span className="hero-trust-item">
-              <Users size={18} /> 150+ Players and growing
+              <Users size={18} /> 300+ Players and growing
             </span>
           </div>
         </div>
