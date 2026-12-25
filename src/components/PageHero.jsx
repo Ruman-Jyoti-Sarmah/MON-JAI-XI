@@ -1,9 +1,12 @@
 import { motion } from 'framer-motion';
 
-export default function PageHero({ eyebrow, title, accent, subtitle, image, imageAlt = '' }) {
+export default function PageHero({ eyebrow, title, accent, subtitle, image }) {
   return (
-    <section className="page-hero">
-      <div className={`container page-hero-inner ${image ? 'has-image' : ''}`}>
+    <section
+      className={`page-hero ${image ? 'has-bg' : ''}`}
+      style={image ? { backgroundImage: `url(${image})` } : undefined}
+    >
+      <div className="container page-hero-inner">
         <motion.div
           className="page-hero-copy"
           initial={{ opacity: 0, y: 24 }}
@@ -16,17 +19,6 @@ export default function PageHero({ eyebrow, title, accent, subtitle, image, imag
           </h1>
           {subtitle && <p>{subtitle}</p>}
         </motion.div>
-
-        {image && (
-          <motion.div
-            className="page-hero-media"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <img src={image} alt={imageAlt} />
-          </motion.div>
-        )}
       </div>
     </section>
   );
