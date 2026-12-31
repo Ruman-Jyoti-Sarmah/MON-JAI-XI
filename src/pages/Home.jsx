@@ -1,5 +1,6 @@
+import { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import {
   ArrowRight,
   CheckCircle2,
@@ -18,6 +19,9 @@ import Counter from '../components/Counter';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
 import MatchCenter from '../components/MatchCenter';
+import JerseyShowcase from '../components/JerseyShowcase';
+import HeroJersey from '../components/HeroJersey';
+import Marquee from '../components/Marquee';
 import { STATS, PILLARS, BRANCHES, MANAGEMENT } from '../data/siteData';
 
 const PILLAR_ICONS = [Trophy, Palette, GraduationCap, HeartHandshake];
@@ -32,13 +36,19 @@ const fadeUp = {
 };
 
 export default function Home() {
+  const heroRef = useRef(null);
+  const { scrollYProgress } = useScroll({ target: heroRef, offset: ['start start', 'end end'] });
+  const textY = useTransform(scrollYProgress, [0, 1], [0, -70]);
+  const textFade = useTransform(scrollYProgress, [0, 0.6, 1], [1, 1, 0.2]);
+
   return (
     <>
-      {/* ---------- Hero ---------- */}
-      <section className="hero" style={{ backgroundImage: `url(${heroBg})` }}>
+      {/* ---------- Hero (sticky stage + 3D jersey) ---------- */}
+      <section className="hero-wrap" ref={heroRef}>
+      <div className="hero" style={{ backgroundImage: `url(${heroBg})` }}>
 
-        <div className="container hero-inner">
-          <div className="hero-content">
+        <div className="container hero-inner hero-grid">
+          <motion.div className="hero-content" style={{ y: textY, opacity: textFade }}>
             <motion.span
               className="hero-badge"
               initial={{ opacity: 0, y: -12 }}
@@ -95,10 +105,15 @@ export default function Home() {
               </span>
 
             </motion.div>
-          </div>
+          </motion.div>
 
+          <HeroJersey progress={scrollYProgress} />
         </div>
+      </div>
       </section>
+
+      {/* ---------- Marquee strip ---------- */}
+      <Marquee />
 
       {/* ---------- Match Center (today / next match) ---------- */}
       <MatchCenter />
@@ -183,6 +198,9 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* ---------- Jersey showcase ---------- */}
+      <JerseyShowcase />
 
       {/* ---------- Leadership preview ---------- */}
       <section className="section" style={{ paddingTop: 0 }}>

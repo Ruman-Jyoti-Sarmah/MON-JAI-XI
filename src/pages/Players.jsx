@@ -5,6 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
 import CTABand from '../components/CTABand';
+import Tilt from '../components/Tilt';
 import playersHero from '../assets/photos/players-hero.jpg';
 import { PLAYERS } from '../data/siteData';
 import { initials } from '../utils/format';
@@ -67,12 +68,13 @@ export default function Players() {
                 <motion.article
                   layout
                   key={player.name}
-                  className="player-card"
+                  className="player-card-wrap"
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.3 }}
                 >
+                  <Tilt className="player-card">
                   <div className="player-photo">
                     {player.photo ? (
                       <img
@@ -90,6 +92,7 @@ export default function Players() {
                     <h3 className="player-name">{player.name}</h3>
                     <div className="player-role">{player.role}</div>
                   </div>
+                  </Tilt>
                 </motion.article>
               ))}
             </AnimatePresence>
